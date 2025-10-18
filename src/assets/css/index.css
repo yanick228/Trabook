@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --clr-primary-1: #FA7436;
+    --clr-primary-2: #222222;
+
+    --clr-secondary-1: #4086F4;
+    --clr-secondary-2: #FFB60A;
+
+    --clr-text-dark: #222222;
+    --clr-text-medium: #444444;
+    --clr-text-light: #666666;
+
+    --clr-icon-1: #999999;
+    --clr-icon-2: #E5E5E5;
+    --clr-icon-3: #FA7436;
+
+    --clr-btn-primary: #FA7436;
+
+    --clr-bg-1: #FA7436;
+    --clr-bg-2: #fefcfb;
+    --clr-bg-3: #1f3695;
+
+    --clr-white: #ffffff;
+    --clr-black: #000000;
+
+    --font-primary: 'Poppins', sans-serif;
+    --font-secondary: 'Volkhov', serif;
+}
+
+body {
+
+    font-family: 'Urbanist', sans-serif;
+}
+
+
+/* === Header Css === */
+.header{
+    font-family: var(--font-primary);
+    background-color: var(--clr-bg-2);
+}
+
+
+.btn-login {
+    font-weight: 700;
+    color: var(--clr-primary-1);
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5rem 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+    color: #d85e2d;
+}
+
+.btn-signup {
+    background-color: var(--clr-primary-1);
+    color: white;
+    font-weight: 700;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-signup:hover {
+    background-color: #d85e2d;
+}
+
+
+.nav-link:hover {
+    color: #FA7436!important;
+}
+
+.navbar-toggler {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+/* === Footers Css === */
+
+.footer_bg{
+    background-color: var(--clr-bg-2);
+}
+
+.icons-circle {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.icons-circle:hover {
+    background-color:var(--clr-btn-primary) !important;
+    color: #fff !important;
+}
+
+/* === Home Css === */
+.hero-left{
+    font-family: var(--font-secondary);
+    font-size: 56px;
+}
+
+.hero-left-red{
+    color:  var(--clr-primary-1);
+}
+
+.hero-description{
+    font-size: 20px;
+    font-family: var(--font-primary);
+
+}
+
+.btn-discover{
+    font-size: 18px!important;
+    font-family: var(--font-primary);
+    border-radius: 5px;
+    color:  var(--clr-primary-1) !important;
+    border-color:  var(--clr-primary-1) !important;
+    width: 178px;
+    height: 50px;
+}
+
+.btn-discover:hover {
+    color: white!important;
+    background:  var(--clr-bg-1) !important;
+}
+
+.home-section {
+   background: var(--clr-bg-2);
+
+}
+.home-container{
+    margin-bottom: 20px;
+}
+
+.search-section{
+    max-width: 850px!important;
+    margin: 0 auto;
+    background-color: white;
+}
+.input-section input{
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background-color: #fff
+}
+
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.form-input {
+    width: 100%;
+    max-width: 180px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 15px;
+    outline: none;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+
+.explore-btn {
+    background-color: #FA7436 !important;
+    border-radius: 8px;
+    padding: 10px 24px;
+    transition: background-color 0.3s ease;
+}
+
+.explore-btn:hover {
+    background-color: #d85e2d !important;
+}
+
+/*Css To ThingsTodo*/
+
+.things-to-do{
+    background: #f7f8fc;
+    padding: 120px 0;
+}
+.section-title{
+    font-family: var(--font-secondary);
+    font-size: 48px;
+    font-weight: bold;
+}
+.section-title span{
+    color: var(--clr-primary-1);
+}
+
+.section-description{
+    font-size: 20px;
+    max-width: 550px;
+    font-weight: 400;
+    text-align: center;
+    color: var(--clr-text-light);
+    margin: auto auto 65px;
+
+}
+.card-section{
+    padding: 40px;
+    background: white;
+    box-shadow: 14px 24px 72px hsla(0, 0%, 40%, .1);
+    border-radius: 8px;
+}
+
+.card-title{
+    color: #222;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 34px;
+    margin-bottom: 15px;
+}
+
+.card-description{
+    color: #666;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.image-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem 1rem 0 0; /* même arrondi que l’image */
+}
+
+.book-btn {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #FA7436;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.image-container:hover .book-btn {
+    opacity: 1;
+    bottom: 70px;
+}
+
+.image-container:hover img {
+    filter: brightness(50%);
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-nav-circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1.5px solid #ddd;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    color: #777;
+    font-size: 18px;
+}
+
+.btn-nav-circle:hover {
+    background-color: #fff4ef;
+    border-color: #FA7436;
+    color: #FA7436;
+}
+
+.btn-nav-circle.active {
+    background-color: #FA7436;
+    color: #fff;
+    border: none;
+}
+
+.text-highlight {
+    color: #fa7436;
+}
+
+.text-orange {
+    color: #fa7436;
+}
+
+.plan-card {
+    transition: all 0.3s ease-in-out;
+    background-color: white;
+}
+
+.plan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.plan-image {
+    height: 220px;
+    object-fit: cover;
+}
+
+.btn-nav-circle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-nav-circle.active {
+    background: #fa7436;
+    color: #fff;
+    border: none;
+}
+
+.btn-nav-circle:hover {
+    transform: scale(1.1);
+}
+
+
+.vacation-section{
+    background: #1f3695;
+}
