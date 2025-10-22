@@ -28,13 +28,13 @@ const BestVacationPlan: React.FC = () => {
             days: "10 Days Trip",
             rating: 4.8,
         },
+
     ];
 
     return (
         <section className="vacation-section py-5 text-center">
             <div className="container">
 
-                {/* Ligne avec titre au centre et navigation à droite */}
                 <div className="d-flex justify-content-between align-items-center mb-3">
                     <div className="flex-grow-1">
                         <h2 className="section-title fw-bold mb-2 text-center">
@@ -56,10 +56,10 @@ const BestVacationPlan: React.FC = () => {
                     </div>
                 </div>
 
-                {/* Cartes */}
+
                 <div className="row justify-content-center g-4">
                     {plans.map((plan, index) => (
-                        <div className="col-12 col-sm-6 col-md-3" key={index}>
+                        <div className="col-12 col-sm-6 col-md-4" key={index}>
                             <div className="plan-card shadow-sm rounded-4 overflow-hidden position-relative">
                                 <img
                                     src={plan.image}

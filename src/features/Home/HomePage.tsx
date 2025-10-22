@@ -3,12 +3,15 @@ import home from "../../assets/images/home/hero-explore.png";
 import ThingsToDo from "./components/ThingsToDo.tsx";
 import OffersVoyage from "./components/offersVoyage.tsx";
 import BestVacationPlan from "./components/BestVacationPlan.tsx";
+import AboutSection from "./components/AboutSection.tsx";
+import GetUpdate from "./components/GetUpdate.tsx";
+import Subscribe from "./components/Subscribe.tsx";
 
 const HomePage: React.FC = () => {
 
     return (
 
-        <div className="home-section" >
+        <div className="home-section">
 
             <div className="container home-container">
                 <div className="row align-items-center">
@@ -90,6 +93,12 @@ const HomePage: React.FC = () => {
             <OffersVoyage />
 
             <BestVacationPlan />
+
+            <AboutSection />
+
+            <GetUpdate />
+            
+            <Subscribe />
 
         </div>
 

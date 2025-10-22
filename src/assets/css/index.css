@@ -82,7 +82,8 @@ body {
 /* === Footers Css === */
 
 .footer_bg{
-    background-color: var(--clr-bg-2);
+    background-color: #f7f8fc;
+    padding-top: 150px;
 }
 
 .icons-circle {
@@ -207,6 +208,14 @@ body {
     margin: auto auto 65px;
 
 }
+
+.description{
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--clr-text-light);
+    margin: auto auto 65px;
+
+}
 .card-section{
     padding: 40px;
     background: white;
@@ -307,7 +316,7 @@ body {
 }
 
 .plan-image {
-    height: 220px;
+    height: 327px;
     object-fit: cover;
 }
 
@@ -334,7 +343,29 @@ body {
     transform: scale(1.1);
 }
 
-
-.vacation-section{
-    background: #1f3695;
+.about-section{
+    background: #f7f8fc;
+    padding: 120px 0 120px 0;
 }
+
+.about-description{
+    font-weight: 400;
+    font-size: 20px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.desc{
+    width: 504px;
+}
+
+.update-description{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.date-style{
+    font-size: 16px;
+    color: #999999;
+}
+

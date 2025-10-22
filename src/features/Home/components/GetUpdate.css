@@ -1,0 +1,117 @@
+.subscribe-section {
+    padding: 60px 0;
+    margin-bottom: -100px; /* Overlap with footer */
+}
+
+.subscribe-wrapper {
+    background-color: #FA7436;
+    border-radius: 20px;
+    padding: 60px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.subscribe-wrapper::after {
+    content: '🌴'; /* Placeholder for palm tree icon */
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    font-size: 5rem;
+    color: rgba(255, 255, 255, 0.5);
+    transform: rotate(15deg);
+}
+
+.subscribe-wrapper::before {
+    content: '';
+    position: absolute;
+    bottom: -150px;
+    left: -150px;
+    width: 300px;
+    height: 300px;
+    border: 60px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+
+.subscribe-title {
+    color: white;
+    font-weight: bold;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.subscribe-input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    padding: 10px;
+    font-size: 1rem;
+}
+
+.subscribe-button {
+    background-color: #FA7436;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .subscribe-wrapper {
+        padding: 40px 20px;
+    }
+
+    .subscribe-title {
+        font-size: 1.8rem;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+        gap: 10px;
+        background-color: transparent;
+        padding: 0;
+    }
+
+    .subscribe-input,
+    .subscribe-button {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .subscribe-input {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .subscribe-button {
+        padding: 15px;
+    }
+
+    .subscribe-wrapper::after {
+        top: 10px;
+        right: 10px;
+        font-size: 3rem;
+    }
+
+    .subscribe-section {
+        margin-bottom: -150px; /* Adjust overlap for mobile */
+    }
+
+    .footer_bg {
+        padding-top: 170px !important; /* Adjust footer padding for mobile */
+    }
+}

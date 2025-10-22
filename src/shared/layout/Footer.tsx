@@ -5,7 +5,7 @@ import logo from "../../assets/images/logos/trav-logo.png";
 
 const Footer: React.FC = () => {
     return (
-        <footer className="footer_bg pt-5">
+        <footer className="footer_bg" style={{ backgroundColor: '#F7F8FC', paddingTop: '120px' }}>
             <div className="container pb-4">
                 <div className="row gy-4 text-center text-md-start">
 
